@@ -1,0 +1,30 @@
+{
+  "about": "Button. Its letters are 21 px; big makes them 30.",
+  "options": {"text": ["Face.Text"], "color": {"green": {"Skin/UIGradient.Color": [[0, "#8be04a"], [1, "#3da31c"]]}, "blue": {"Skin/UIGradient.Color": [[0, "#4cc4ff"], [1, "#1f74e0"]]}, "red": {"Skin/UIGradient.Color": [[0, "#ff6b6b"], [1, "#d42a35"]]}, "gold": {"Skin/UIGradient.Color": [[0, "#ffd94a"], [1, "#f09a12"]]}, "grey": {"Skin/UIGradient.Color": [[0, "#a9b3c6"], [1, "#6a748c"]]}}, "size": {"normal": {}, "big": {".Size": [0, 200, 0, 68], "Face/UITextSizeConstraint.MaxTextSize": 30, "Face.TextSize": 30}}},
+  "node": {
+    "class": "TextButton",
+    "name": "Button",
+    "props": {"AnchorPoint": [0.5, 0.5], "BackgroundTransparency": 1, "Size": [0, 130, 0, 52], "Text": "", "AutoButtonColor": false},
+    "children": [
+      {
+        "class": "Frame",
+        "name": "Skin",
+        "props": {"BackgroundColor3": "#ffffff", "BorderSizePixel": 0, "Size": [1, 0, 1, 0]},
+        "children": [
+          {"class": "UICorner", "name": "UICorner", "props": {"CornerRadius": [0, 10]}},
+          {"class": "UIStroke", "name": "UIStroke", "props": {"Thickness": 3, "ApplyStrokeMode": "Border", "Color": "#000000"}},
+          {"class": "UIGradient", "name": "UIGradient", "props": {"Rotation": 90, "Color": [[0, "#8be04a"], [1, "#3da31c"]]}}
+        ]
+      },
+      {
+        "class": "TextLabel",
+        "name": "Face",
+        "props": {"BackgroundTransparency": 1, "FontFace": "Montserrat ExtraBold", "TextColor3": "#ffffff", "TextSize": 21, "Text": "Button", "Position": [0, 8, 0, 0], "Size": [1, -16, 1, -3], "TextScaled": true, "TextWrapped": true, "ZIndex": 3},
+        "children": [
+          {"class": "UIStroke", "name": "UIStroke", "props": {"StrokeSizingMode": "ScaledSize", "Thickness": 0.115}},
+          {"class": "UITextSizeConstraint", "name": "UITextSizeConstraint", "props": {"MaxTextSize": 21, "MinTextSize": 12}}
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "about": "Only the header bar.",
+  "options": {"title": ["Heading/Title.Text"], "icon": ["Heading/Icon.Image"], "color": {"green": {"Art/UIGradient.Color": [[0, "#8be04a"], [1, "#3da31c"]]}, "blue": {"Art/UIGradient.Color": [[0, "#4cc4ff"], [1, "#1f74e0"]]}, "red": {"Art/UIGradient.Color": [[0, "#ff6b6b"], [1, "#d42a35"]]}, "gold": {"Art/UIGradient.Color": [[0, "#ffd94a"], [1, "#f09a12"]]}, "grey": {"Art/UIGradient.Color": [[0, "#a9b3c6"], [1, "#6a748c"]]}}},
+  "node": {
+    "children": [
+      {
+        "class": "Frame",
+        "name": "Art",
+        "props": {"BackgroundColor3": "#ffffff", "BorderSizePixel": 0, "ZIndex": 0, "Size": [1, 0, 1, 0]},
+        "children": [
+          {"class": "UICorner", "name": "UICorner", "props": {"CornerRadius": [0, 12]}},
+          {"class": "UIStroke", "name": "UIStroke", "props": {"Thickness": 4, "ApplyStrokeMode": "Border", "Color": "#000000"}},
+          {"class": "UIGradient", "name": "UIGradient", "props": {"Rotation": 90, "Color": [[0, "#4cc4ff"], [1, "#1f74e0"]]}}
+        ]
+      },
+      {
+        "children": [
+          {"class": "UIListLayout", "name": "UIListLayout", "props": {"VerticalAlignment": "Center", "FillDirection": "Horizontal", "Padding": [0, 12], "SortOrder": "LayoutOrder"}},
+          {"class": "ImageLabel", "name": "Icon", "props": {"LayoutOrder": 2, "Image": "art/icons/star.png", "BackgroundTransparency": 1, "ScaleType": "Fit", "Size": [0, 60, 0, 60]}},
+          {
+            "children": [
+              {"class": "UIStroke", "name": "UIStroke", "props": {"StrokeSizingMode": "ScaledSize", "Thickness": 0.115}}
+            ],
+            "class": "TextLabel",
+            "name": "Title",
+            "props": {"LayoutOrder": 3, "FontFace": "Montserrat ExtraBold", "BackgroundTransparency": 1, "TextColor3": "#ffffff", "AutomaticSize": "X", "Text": "Title", "TextSize": 42, "Size": [0, 0, 1, 0]}
+          }
+        ],
+        "class": "Frame",
+        "name": "Heading",
+        "props": {"BorderSizePixel": 0, "Position": [0, 16, 0, 0], "BackgroundTransparency": 1, "Size": [1, -120, 1, 0]}
+      },
+      {
+        "class": "TextButton",
+        "name": "Close",
+        "props": {"Text": "", "AutoButtonColor": false, "AnchorPoint": [0.5, 0.5], "BackgroundTransparency": 1, "Position": [1, -46, 0.5, 0], "Size": [0, 56, 0, 56], "ZIndex": 2},
+        "children": [
+          {
+            "class": "Frame",
+            "name": "Skin",
+            "props": {"BackgroundColor3": "#ffffff", "BorderSizePixel": 0, "Size": [1, 0, 1, 0]},
+            "children": [
+              {"class": "UICorner", "name": "UICorner", "props": {"CornerRadius": [0, 10]}},
+              {"class": "UIStroke", "name": "UIStroke", "props": {"Thickness": 3, "ApplyStrokeMode": "Border", "Color": "#000000"}},
+              {"class": "UIGradient", "name": "UIGradient", "props": {"Rotation": 90, "Color": [[0, "#ff6b6b"], [1, "#d42a35"]]}}
+            ]
+          },
+          {
+            "class": "TextLabel",
+            "name": "Glyph",
+            "props": {"BackgroundTransparency": 1, "Size": [1, 0, 1, 0], "ZIndex": 2, "FontFace": "Montserrat ExtraBold", "TextColor3": "#ffffff", "TextSize": 34, "Text": "X"},
+            "children": [
+              {"class": "UIStroke", "name": "UIStroke", "props": {"StrokeSizingMode": "ScaledSize", "Thickness": 0.1}}
+            ]
+          }
+        ]
+      }
+    ],
+    "class": "Frame",
+    "name": "Header",
+    "props": {"BackgroundTransparency": 1, "Active": true, "ZIndex": 3, "BorderSizePixel": 0, "Size": [1, 0, 0, 80]}
+  }
+}

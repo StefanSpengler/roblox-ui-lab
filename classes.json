@@ -1,0 +1,1880 @@
+{
+"classes": {
+"BillboardGui": {
+"defaults": {
+"Active": false,
+"AlwaysOnTop": false,
+"Brightness": 1,
+"ClipsDescendants": false,
+"DistanceLowerLimit": 0,
+"DistanceUpperLimit": -1,
+"Enabled": true,
+"LightInfluence": 0,
+"MaxDistance": 1000000000,
+"ResetOnSpawn": true,
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": false,
+"Size": [
+0,
+0,
+0,
+0
+],
+"SizeOffset": [
+0,
+0
+],
+"ZIndexBehavior": "Global"
+},
+"enums": {
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"ZIndexBehavior": "ZIndexBehavior"
+},
+"types": {
+"Active": "boolean",
+"AlwaysOnTop": "boolean",
+"Brightness": "number",
+"ClipsDescendants": "boolean",
+"DistanceLowerLimit": "number",
+"DistanceUpperLimit": "number",
+"Enabled": "boolean",
+"LightInfluence": "number",
+"MaxDistance": "number",
+"ResetOnSpawn": "boolean",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"Size": "UDim2",
+"SizeOffset": "Vector2",
+"ZIndexBehavior": "EnumItem"
+}
+},
+"CanvasGroup": {
+"defaults": {
+"Active": false,
+"AnchorPoint": [
+0,
+0
+],
+"AutomaticSize": "None",
+"BackgroundColor3": "#a3a2a5",
+"BackgroundTransparency": 0,
+"BorderColor3": "#1b2a35",
+"BorderMode": "Outline",
+"BorderSizePixel": 1,
+"ClipsDescendants": true,
+"Draggable": false,
+"GroupColor3": "#ffffff",
+"GroupTransparency": 0,
+"Interactable": true,
+"LayoutOrder": 0,
+"Position": [
+0,
+0,
+0,
+0
+],
+"Rotation": 0,
+"Selectable": false,
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": false,
+"SelectionOrder": 0,
+"Size": [
+0,
+0,
+0,
+0
+],
+"SizeConstraint": "RelativeXY",
+"Visible": true,
+"ZIndex": 1
+},
+"enums": {
+"AutomaticSize": "AutomaticSize",
+"BorderMode": "BorderMode",
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"SizeConstraint": "SizeConstraint"
+},
+"types": {
+"Active": "boolean",
+"AnchorPoint": "Vector2",
+"AutomaticSize": "EnumItem",
+"BackgroundColor3": "Color3",
+"BackgroundTransparency": "number",
+"BorderColor3": "Color3",
+"BorderMode": "EnumItem",
+"BorderSizePixel": "number",
+"ClipsDescendants": "boolean",
+"Draggable": "boolean",
+"GroupColor3": "Color3",
+"GroupTransparency": "number",
+"Interactable": "boolean",
+"LayoutOrder": "number",
+"Position": "UDim2",
+"Rotation": "number",
+"Selectable": "boolean",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"SelectionOrder": "number",
+"Size": "UDim2",
+"SizeConstraint": "EnumItem",
+"Visible": "boolean",
+"ZIndex": "number"
+}
+},
+"Folder": {
+"defaults": {
+"IconTint": "#000000"
+},
+"enums": [],
+"types": {
+"IconTint": "Color3"
+}
+},
+"Frame": {
+"defaults": {
+"Active": false,
+"AnchorPoint": [
+0,
+0
+],
+"AutomaticSize": "None",
+"BackgroundColor3": "#a3a2a5",
+"BackgroundTransparency": 0,
+"BorderColor3": "#1b2a35",
+"BorderMode": "Outline",
+"BorderSizePixel": 1,
+"ClipsDescendants": false,
+"Draggable": false,
+"Interactable": true,
+"LayoutOrder": 0,
+"Position": [
+0,
+0,
+0,
+0
+],
+"Rotation": 0,
+"Selectable": false,
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": false,
+"SelectionOrder": 0,
+"Size": [
+0,
+0,
+0,
+0
+],
+"SizeConstraint": "RelativeXY",
+"Style": "Custom",
+"Visible": true,
+"ZIndex": 1
+},
+"enums": {
+"AutomaticSize": "AutomaticSize",
+"BorderMode": "BorderMode",
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"SizeConstraint": "SizeConstraint",
+"Style": "FrameStyle"
+},
+"types": {
+"Active": "boolean",
+"AnchorPoint": "Vector2",
+"AutomaticSize": "EnumItem",
+"BackgroundColor3": "Color3",
+"BackgroundTransparency": "number",
+"BorderColor3": "Color3",
+"BorderMode": "EnumItem",
+"BorderSizePixel": "number",
+"ClipsDescendants": "boolean",
+"Draggable": "boolean",
+"Interactable": "boolean",
+"LayoutOrder": "number",
+"Position": "UDim2",
+"Rotation": "number",
+"Selectable": "boolean",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"SelectionOrder": "number",
+"Size": "UDim2",
+"SizeConstraint": "EnumItem",
+"Style": "EnumItem",
+"Visible": "boolean",
+"ZIndex": "number"
+}
+},
+"ImageButton": {
+"defaults": {
+"Active": true,
+"AnchorPoint": [
+0,
+0
+],
+"AutoButtonColor": true,
+"AutomaticSize": "None",
+"BackgroundColor3": "#a3a2a5",
+"BackgroundTransparency": 0,
+"BorderColor3": "#1b2a35",
+"BorderMode": "Outline",
+"BorderSizePixel": 1,
+"ClipsDescendants": false,
+"Draggable": false,
+"HoverImage": "",
+"Image": "",
+"ImageColor3": "#ffffff",
+"ImageRectOffset": [
+0,
+0
+],
+"ImageRectSize": [
+0,
+0
+],
+"ImageTransparency": 0,
+"Interactable": true,
+"LayoutOrder": 0,
+"Modal": false,
+"Position": [
+0,
+0,
+0,
+0
+],
+"PressedImage": "",
+"ResampleMode": "Default",
+"Rotation": 0,
+"ScaleType": "Stretch",
+"Selectable": true,
+"Selected": false,
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": false,
+"SelectionOrder": 0,
+"Size": [
+0,
+0,
+0,
+0
+],
+"SizeConstraint": "RelativeXY",
+"SliceCenter": [
+0,
+0,
+0,
+0
+],
+"SliceScale": 1,
+"Style": "Custom",
+"TileSize": [
+1,
+0,
+1,
+0
+],
+"Visible": true,
+"ZIndex": 1
+},
+"enums": {
+"AutomaticSize": "AutomaticSize",
+"BorderMode": "BorderMode",
+"ResampleMode": "ResamplerMode",
+"ScaleType": "ScaleType",
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"SizeConstraint": "SizeConstraint",
+"Style": "ButtonStyle"
+},
+"types": {
+"Active": "boolean",
+"AnchorPoint": "Vector2",
+"AutoButtonColor": "boolean",
+"AutomaticSize": "EnumItem",
+"BackgroundColor3": "Color3",
+"BackgroundTransparency": "number",
+"BorderColor3": "Color3",
+"BorderMode": "EnumItem",
+"BorderSizePixel": "number",
+"ClipsDescendants": "boolean",
+"Draggable": "boolean",
+"HoverImage": "string",
+"Image": "string",
+"ImageColor3": "Color3",
+"ImageRectOffset": "Vector2",
+"ImageRectSize": "Vector2",
+"ImageTransparency": "number",
+"Interactable": "boolean",
+"LayoutOrder": "number",
+"Modal": "boolean",
+"Position": "UDim2",
+"PressedImage": "string",
+"ResampleMode": "EnumItem",
+"Rotation": "number",
+"ScaleType": "EnumItem",
+"Selectable": "boolean",
+"Selected": "boolean",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"SelectionOrder": "number",
+"Size": "UDim2",
+"SizeConstraint": "EnumItem",
+"SliceCenter": "Rect",
+"SliceScale": "number",
+"Style": "EnumItem",
+"TileSize": "UDim2",
+"Visible": "boolean",
+"ZIndex": "number"
+}
+},
+"ImageLabel": {
+"defaults": {
+"Active": false,
+"AnchorPoint": [
+0,
+0
+],
+"AutomaticSize": "None",
+"BackgroundColor3": "#a3a2a5",
+"BackgroundTransparency": 0,
+"BorderColor3": "#1b2a35",
+"BorderMode": "Outline",
+"BorderSizePixel": 1,
+"ClipsDescendants": false,
+"Draggable": false,
+"Image": "",
+"ImageColor3": "#ffffff",
+"ImageRectOffset": [
+0,
+0
+],
+"ImageRectSize": [
+0,
+0
+],
+"ImageTransparency": 0,
+"Interactable": true,
+"LayoutOrder": 0,
+"Position": [
+0,
+0,
+0,
+0
+],
+"ResampleMode": "Default",
+"Rotation": 0,
+"ScaleType": "Stretch",
+"Selectable": false,
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": false,
+"SelectionOrder": 0,
+"Size": [
+0,
+0,
+0,
+0
+],
+"SizeConstraint": "RelativeXY",
+"SliceCenter": [
+0,
+0,
+0,
+0
+],
+"SliceScale": 1,
+"TileSize": [
+1,
+0,
+1,
+0
+],
+"Visible": true,
+"ZIndex": 1
+},
+"enums": {
+"AutomaticSize": "AutomaticSize",
+"BorderMode": "BorderMode",
+"ResampleMode": "ResamplerMode",
+"ScaleType": "ScaleType",
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"SizeConstraint": "SizeConstraint"
+},
+"types": {
+"Active": "boolean",
+"AnchorPoint": "Vector2",
+"AutomaticSize": "EnumItem",
+"BackgroundColor3": "Color3",
+"BackgroundTransparency": "number",
+"BorderColor3": "Color3",
+"BorderMode": "EnumItem",
+"BorderSizePixel": "number",
+"ClipsDescendants": "boolean",
+"Draggable": "boolean",
+"Image": "string",
+"ImageColor3": "Color3",
+"ImageRectOffset": "Vector2",
+"ImageRectSize": "Vector2",
+"ImageTransparency": "number",
+"Interactable": "boolean",
+"LayoutOrder": "number",
+"Position": "UDim2",
+"ResampleMode": "EnumItem",
+"Rotation": "number",
+"ScaleType": "EnumItem",
+"Selectable": "boolean",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"SelectionOrder": "number",
+"Size": "UDim2",
+"SizeConstraint": "EnumItem",
+"SliceCenter": "Rect",
+"SliceScale": "number",
+"TileSize": "UDim2",
+"Visible": "boolean",
+"ZIndex": "number"
+}
+},
+"ScreenGui": {
+"defaults": {
+"ClipToDeviceSafeArea": true,
+"DisplayOrder": 0,
+"Enabled": true,
+"ResetOnSpawn": true,
+"SafeAreaCompatibility": "FullscreenExtension",
+"ScreenInsets": "CoreUISafeInsets",
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": false,
+"ZIndexBehavior": "Global"
+},
+"enums": {
+"SafeAreaCompatibility": "SafeAreaCompatibility",
+"ScreenInsets": "ScreenInsets",
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"ZIndexBehavior": "ZIndexBehavior"
+},
+"types": {
+"ClipToDeviceSafeArea": "boolean",
+"DisplayOrder": "number",
+"Enabled": "boolean",
+"ResetOnSpawn": "boolean",
+"SafeAreaCompatibility": "EnumItem",
+"ScreenInsets": "EnumItem",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"ZIndexBehavior": "EnumItem"
+}
+},
+"ScrollingFrame": {
+"defaults": {
+"Active": false,
+"AnchorPoint": [
+0,
+0
+],
+"AutomaticCanvasSize": "None",
+"AutomaticSize": "None",
+"BackgroundColor3": "#a3a2a5",
+"BackgroundTransparency": 0,
+"BorderColor3": "#1b2a35",
+"BorderMode": "Outline",
+"BorderSizePixel": 1,
+"CanvasPosition": [
+0,
+0
+],
+"CanvasSize": [
+0,
+0,
+2,
+0
+],
+"ClipsDescendants": true,
+"Draggable": false,
+"ElasticBehavior": "WhenScrollable",
+"HorizontalScrollBarInset": "None",
+"Interactable": true,
+"LayoutOrder": 0,
+"Position": [
+0,
+0,
+0,
+0
+],
+"Rotation": 0,
+"ScrollBarImageColor3": "#ffffff",
+"ScrollBarImageTransparency": 0,
+"ScrollBarThickness": 12,
+"ScrollingDirection": "XY",
+"ScrollingEnabled": true,
+"Selectable": true,
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": true,
+"SelectionOrder": 0,
+"Size": [
+0,
+0,
+0,
+0
+],
+"SizeConstraint": "RelativeXY",
+"VerticalScrollBarInset": "None",
+"VerticalScrollBarPosition": "Right",
+"Visible": true,
+"ZIndex": 1
+},
+"enums": {
+"AutomaticCanvasSize": "AutomaticSize",
+"AutomaticSize": "AutomaticSize",
+"BorderMode": "BorderMode",
+"ElasticBehavior": "ElasticBehavior",
+"HorizontalScrollBarInset": "ScrollBarInset",
+"ScrollingDirection": "ScrollingDirection",
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"SizeConstraint": "SizeConstraint",
+"VerticalScrollBarInset": "ScrollBarInset",
+"VerticalScrollBarPosition": "VerticalScrollBarPosition"
+},
+"types": {
+"Active": "boolean",
+"AnchorPoint": "Vector2",
+"AutomaticCanvasSize": "EnumItem",
+"AutomaticSize": "EnumItem",
+"BackgroundColor3": "Color3",
+"BackgroundTransparency": "number",
+"BorderColor3": "Color3",
+"BorderMode": "EnumItem",
+"BorderSizePixel": "number",
+"CanvasPosition": "Vector2",
+"CanvasSize": "UDim2",
+"ClipsDescendants": "boolean",
+"Draggable": "boolean",
+"ElasticBehavior": "EnumItem",
+"HorizontalScrollBarInset": "EnumItem",
+"Interactable": "boolean",
+"LayoutOrder": "number",
+"Position": "UDim2",
+"Rotation": "number",
+"ScrollBarImageColor3": "Color3",
+"ScrollBarImageTransparency": "number",
+"ScrollBarThickness": "number",
+"ScrollingDirection": "EnumItem",
+"ScrollingEnabled": "boolean",
+"Selectable": "boolean",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"SelectionOrder": "number",
+"Size": "UDim2",
+"SizeConstraint": "EnumItem",
+"VerticalScrollBarInset": "EnumItem",
+"VerticalScrollBarPosition": "EnumItem",
+"Visible": "boolean",
+"ZIndex": "number"
+}
+},
+"SurfaceGui": {
+"defaults": {
+"Active": true,
+"AlwaysOnTop": false,
+"Brightness": 1,
+"CanvasSize": [
+800,
+600
+],
+"ClipsDescendants": false,
+"Enabled": true,
+"Face": "Front",
+"LightInfluence": 0,
+"MaxDistance": 0,
+"PixelsPerStud": 50,
+"ResetOnSpawn": true,
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": false,
+"SizingMode": "FixedSize",
+"ToolPunchThroughDistance": 0,
+"ZIndexBehavior": "Global",
+"ZOffset": 0
+},
+"enums": {
+"Face": "NormalId",
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"SizingMode": "SurfaceGuiSizingMode",
+"ZIndexBehavior": "ZIndexBehavior"
+},
+"types": {
+"Active": "boolean",
+"AlwaysOnTop": "boolean",
+"Brightness": "number",
+"CanvasSize": "Vector2",
+"ClipsDescendants": "boolean",
+"Enabled": "boolean",
+"Face": "EnumItem",
+"LightInfluence": "number",
+"MaxDistance": "number",
+"PixelsPerStud": "number",
+"ResetOnSpawn": "boolean",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"SizingMode": "EnumItem",
+"ToolPunchThroughDistance": "number",
+"ZIndexBehavior": "EnumItem",
+"ZOffset": "number"
+}
+},
+"TextBox": {
+"defaults": {
+"Active": true,
+"AnchorPoint": [
+0,
+0
+],
+"AutomaticSize": "None",
+"BackgroundColor3": "#a3a2a5",
+"BackgroundTransparency": 0,
+"BorderColor3": "#1b2a35",
+"BorderMode": "Outline",
+"BorderSizePixel": 1,
+"ClearTextOnFocus": true,
+"ClipsDescendants": false,
+"Draggable": false,
+"FontFace": "LegacyArial Regular",
+"Interactable": true,
+"LayoutOrder": 0,
+"LineHeight": 1,
+"MaxVisibleGraphemes": -1,
+"MultiLine": false,
+"OpenTypeFeatures": "",
+"PlaceholderColor3": "#808080",
+"PlaceholderText": "",
+"Position": [
+0,
+0,
+0,
+0
+],
+"RichText": false,
+"Rotation": 0,
+"Selectable": true,
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": false,
+"SelectionOrder": 0,
+"ShowNativeInput": true,
+"Size": [
+0,
+0,
+0,
+0
+],
+"SizeConstraint": "RelativeXY",
+"Text": "TextBox",
+"TextColor3": "#1b2a35",
+"TextDirection": "Auto",
+"TextEditable": true,
+"TextScaled": false,
+"TextSize": 8,
+"TextStrokeColor3": "#000000",
+"TextStrokeTransparency": 1,
+"TextTransparency": 0,
+"TextTruncate": "None",
+"TextWrapped": false,
+"TextXAlignment": "Center",
+"TextYAlignment": "Center",
+"Visible": true,
+"ZIndex": 1
+},
+"enums": {
+"AutomaticSize": "AutomaticSize",
+"BorderMode": "BorderMode",
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"SizeConstraint": "SizeConstraint",
+"TextDirection": "TextDirection",
+"TextTruncate": "TextTruncate",
+"TextXAlignment": "TextXAlignment",
+"TextYAlignment": "TextYAlignment"
+},
+"types": {
+"Active": "boolean",
+"AnchorPoint": "Vector2",
+"AutomaticSize": "EnumItem",
+"BackgroundColor3": "Color3",
+"BackgroundTransparency": "number",
+"BorderColor3": "Color3",
+"BorderMode": "EnumItem",
+"BorderSizePixel": "number",
+"ClearTextOnFocus": "boolean",
+"ClipsDescendants": "boolean",
+"Draggable": "boolean",
+"FontFace": "Font",
+"Interactable": "boolean",
+"LayoutOrder": "number",
+"LineHeight": "number",
+"MaxVisibleGraphemes": "number",
+"MultiLine": "boolean",
+"OpenTypeFeatures": "string",
+"PlaceholderColor3": "Color3",
+"PlaceholderText": "string",
+"Position": "UDim2",
+"RichText": "boolean",
+"Rotation": "number",
+"Selectable": "boolean",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"SelectionOrder": "number",
+"ShowNativeInput": "boolean",
+"Size": "UDim2",
+"SizeConstraint": "EnumItem",
+"Text": "string",
+"TextColor3": "Color3",
+"TextDirection": "EnumItem",
+"TextEditable": "boolean",
+"TextScaled": "boolean",
+"TextSize": "number",
+"TextStrokeColor3": "Color3",
+"TextStrokeTransparency": "number",
+"TextTransparency": "number",
+"TextTruncate": "EnumItem",
+"TextWrapped": "boolean",
+"TextXAlignment": "EnumItem",
+"TextYAlignment": "EnumItem",
+"Visible": "boolean",
+"ZIndex": "number"
+}
+},
+"TextButton": {
+"defaults": {
+"Active": true,
+"AnchorPoint": [
+0,
+0
+],
+"AutoButtonColor": true,
+"AutomaticSize": "None",
+"BackgroundColor3": "#a3a2a5",
+"BackgroundTransparency": 0,
+"BorderColor3": "#1b2a35",
+"BorderMode": "Outline",
+"BorderSizePixel": 1,
+"ClipsDescendants": false,
+"Draggable": false,
+"FontFace": "LegacyArial Regular",
+"Interactable": true,
+"LayoutOrder": 0,
+"LineHeight": 1,
+"MaxVisibleGraphemes": -1,
+"Modal": false,
+"OpenTypeFeatures": "",
+"Position": [
+0,
+0,
+0,
+0
+],
+"RichText": false,
+"Rotation": 0,
+"Selectable": true,
+"Selected": false,
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": false,
+"SelectionOrder": 0,
+"Size": [
+0,
+0,
+0,
+0
+],
+"SizeConstraint": "RelativeXY",
+"Style": "Custom",
+"Text": "Button",
+"TextColor3": "#1b2a35",
+"TextDirection": "Auto",
+"TextScaled": false,
+"TextSize": 8,
+"TextStrokeColor3": "#000000",
+"TextStrokeTransparency": 1,
+"TextTransparency": 0,
+"TextTruncate": "None",
+"TextWrapped": false,
+"TextXAlignment": "Center",
+"TextYAlignment": "Center",
+"Visible": true,
+"ZIndex": 1
+},
+"enums": {
+"AutomaticSize": "AutomaticSize",
+"BorderMode": "BorderMode",
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"SizeConstraint": "SizeConstraint",
+"Style": "ButtonStyle",
+"TextDirection": "TextDirection",
+"TextTruncate": "TextTruncate",
+"TextXAlignment": "TextXAlignment",
+"TextYAlignment": "TextYAlignment"
+},
+"types": {
+"Active": "boolean",
+"AnchorPoint": "Vector2",
+"AutoButtonColor": "boolean",
+"AutomaticSize": "EnumItem",
+"BackgroundColor3": "Color3",
+"BackgroundTransparency": "number",
+"BorderColor3": "Color3",
+"BorderMode": "EnumItem",
+"BorderSizePixel": "number",
+"ClipsDescendants": "boolean",
+"Draggable": "boolean",
+"FontFace": "Font",
+"Interactable": "boolean",
+"LayoutOrder": "number",
+"LineHeight": "number",
+"MaxVisibleGraphemes": "number",
+"Modal": "boolean",
+"OpenTypeFeatures": "string",
+"Position": "UDim2",
+"RichText": "boolean",
+"Rotation": "number",
+"Selectable": "boolean",
+"Selected": "boolean",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"SelectionOrder": "number",
+"Size": "UDim2",
+"SizeConstraint": "EnumItem",
+"Style": "EnumItem",
+"Text": "string",
+"TextColor3": "Color3",
+"TextDirection": "EnumItem",
+"TextScaled": "boolean",
+"TextSize": "number",
+"TextStrokeColor3": "Color3",
+"TextStrokeTransparency": "number",
+"TextTransparency": "number",
+"TextTruncate": "EnumItem",
+"TextWrapped": "boolean",
+"TextXAlignment": "EnumItem",
+"TextYAlignment": "EnumItem",
+"Visible": "boolean",
+"ZIndex": "number"
+}
+},
+"TextLabel": {
+"defaults": {
+"Active": false,
+"AnchorPoint": [
+0,
+0
+],
+"AutomaticSize": "None",
+"BackgroundColor3": "#a3a2a5",
+"BackgroundTransparency": 0,
+"BorderColor3": "#1b2a35",
+"BorderMode": "Outline",
+"BorderSizePixel": 1,
+"ClipsDescendants": false,
+"Draggable": false,
+"FontFace": "LegacyArial Regular",
+"Interactable": true,
+"LayoutOrder": 0,
+"LineHeight": 1,
+"MaxVisibleGraphemes": -1,
+"OpenTypeFeatures": "",
+"Position": [
+0,
+0,
+0,
+0
+],
+"RichText": false,
+"Rotation": 0,
+"Selectable": false,
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": false,
+"SelectionOrder": 0,
+"Size": [
+0,
+0,
+0,
+0
+],
+"SizeConstraint": "RelativeXY",
+"Text": "Label",
+"TextColor3": "#1b2a35",
+"TextDirection": "Auto",
+"TextScaled": false,
+"TextSize": 8,
+"TextStrokeColor3": "#000000",
+"TextStrokeTransparency": 1,
+"TextTransparency": 0,
+"TextTruncate": "None",
+"TextWrapped": false,
+"TextXAlignment": "Center",
+"TextYAlignment": "Center",
+"Visible": true,
+"ZIndex": 1
+},
+"enums": {
+"AutomaticSize": "AutomaticSize",
+"BorderMode": "BorderMode",
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"SizeConstraint": "SizeConstraint",
+"TextDirection": "TextDirection",
+"TextTruncate": "TextTruncate",
+"TextXAlignment": "TextXAlignment",
+"TextYAlignment": "TextYAlignment"
+},
+"types": {
+"Active": "boolean",
+"AnchorPoint": "Vector2",
+"AutomaticSize": "EnumItem",
+"BackgroundColor3": "Color3",
+"BackgroundTransparency": "number",
+"BorderColor3": "Color3",
+"BorderMode": "EnumItem",
+"BorderSizePixel": "number",
+"ClipsDescendants": "boolean",
+"Draggable": "boolean",
+"FontFace": "Font",
+"Interactable": "boolean",
+"LayoutOrder": "number",
+"LineHeight": "number",
+"MaxVisibleGraphemes": "number",
+"OpenTypeFeatures": "string",
+"Position": "UDim2",
+"RichText": "boolean",
+"Rotation": "number",
+"Selectable": "boolean",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"SelectionOrder": "number",
+"Size": "UDim2",
+"SizeConstraint": "EnumItem",
+"Text": "string",
+"TextColor3": "Color3",
+"TextDirection": "EnumItem",
+"TextScaled": "boolean",
+"TextSize": "number",
+"TextStrokeColor3": "Color3",
+"TextStrokeTransparency": "number",
+"TextTransparency": "number",
+"TextTruncate": "EnumItem",
+"TextWrapped": "boolean",
+"TextXAlignment": "EnumItem",
+"TextYAlignment": "EnumItem",
+"Visible": "boolean",
+"ZIndex": "number"
+}
+},
+"UIAspectRatioConstraint": {
+"defaults": {
+"AspectRatio": 1,
+"AspectType": "FitWithinMaxSize",
+"DominantAxis": "Width"
+},
+"enums": {
+"AspectType": "AspectType",
+"DominantAxis": "DominantAxis"
+},
+"types": {
+"AspectRatio": "number",
+"AspectType": "EnumItem",
+"DominantAxis": "EnumItem"
+}
+},
+"UICorner": {
+"defaults": {
+"BottomLeftRadius": [
+0,
+8
+],
+"BottomRightRadius": [
+0,
+8
+],
+"CornerRadius": [
+0,
+8
+],
+"TopLeftRadius": [
+0,
+8
+],
+"TopRightRadius": [
+0,
+8
+]
+},
+"enums": [],
+"types": {
+"BottomLeftRadius": "UDim",
+"BottomRightRadius": "UDim",
+"CornerRadius": "UDim",
+"TopLeftRadius": "UDim",
+"TopRightRadius": "UDim"
+}
+},
+"UIDragDetector": {
+"defaults": {
+"BoundingBehavior": "Automatic",
+"DragAxis": [
+1,
+0
+],
+"DragRelativity": "Absolute",
+"DragRotation": 0,
+"DragSpace": "Parent",
+"DragStyle": "TranslatePlane",
+"DragUDim2": [
+0,
+0,
+0,
+0
+],
+"Enabled": true,
+"MaxDragAngle": 0,
+"MaxDragTranslation": [
+0,
+0,
+0,
+0
+],
+"MinDragAngle": 0,
+"MinDragTranslation": [
+0,
+0,
+0,
+0
+],
+"ResponseStyle": "Offset",
+"Selectable": true,
+"SelectionModeDragSpeed": [
+0,
+300,
+0,
+300
+],
+"SelectionModeRotateSpeed": 90,
+"UIDragSpeedAxisMapping": "XY"
+},
+"enums": {
+"BoundingBehavior": "UIDragDetectorBoundingBehavior",
+"DragRelativity": "UIDragDetectorDragRelativity",
+"DragSpace": "UIDragDetectorDragSpace",
+"DragStyle": "UIDragDetectorDragStyle",
+"ResponseStyle": "UIDragDetectorResponseStyle",
+"UIDragSpeedAxisMapping": "UIDragSpeedAxisMapping"
+},
+"types": {
+"BoundingBehavior": "EnumItem",
+"DragAxis": "Vector2",
+"DragRelativity": "EnumItem",
+"DragRotation": "number",
+"DragSpace": "EnumItem",
+"DragStyle": "EnumItem",
+"DragUDim2": "UDim2",
+"Enabled": "boolean",
+"MaxDragAngle": "number",
+"MaxDragTranslation": "UDim2",
+"MinDragAngle": "number",
+"MinDragTranslation": "UDim2",
+"ResponseStyle": "EnumItem",
+"Selectable": "boolean",
+"SelectionModeDragSpeed": "UDim2",
+"SelectionModeRotateSpeed": "number",
+"UIDragSpeedAxisMapping": "EnumItem"
+}
+},
+"UIFlexItem": {
+"defaults": {
+"FlexMode": "None",
+"GrowRatio": 0,
+"ItemLineAlignment": "Automatic",
+"ShrinkRatio": 0
+},
+"enums": {
+"FlexMode": "UIFlexMode",
+"ItemLineAlignment": "ItemLineAlignment"
+},
+"types": {
+"FlexMode": "EnumItem",
+"GrowRatio": "number",
+"ItemLineAlignment": "EnumItem",
+"ShrinkRatio": "number"
+}
+},
+"UIGradient": {
+"defaults": {
+"Color": [
+[
+0,
+"#ffffff"
+],
+[
+1,
+"#ffffff"
+]
+],
+"Enabled": true,
+"Offset": [
+0,
+0
+],
+"Rotation": 0,
+"Scale": 1,
+"TileMode": "Clamp",
+"Transparency": [
+[
+0,
+0
+],
+[
+1,
+0
+]
+],
+"Type": "Linear"
+},
+"enums": {
+"TileMode": "GradientTileMode",
+"Type": "GradientType"
+},
+"types": {
+"Color": "ColorSequence",
+"Enabled": "boolean",
+"Offset": "Vector2",
+"Rotation": "number",
+"Scale": "number",
+"TileMode": "EnumItem",
+"Transparency": "NumberSequence",
+"Type": "EnumItem"
+}
+},
+"UIGridLayout": {
+"defaults": {
+"CellPadding": [
+0,
+5,
+0,
+5
+],
+"CellSize": [
+0,
+100,
+0,
+100
+],
+"FillDirection": "Horizontal",
+"FillDirectionMaxCells": 0,
+"HorizontalAlignment": "Left",
+"SortOrder": "Name",
+"StartCorner": "TopLeft",
+"VerticalAlignment": "Top"
+},
+"enums": {
+"FillDirection": "FillDirection",
+"HorizontalAlignment": "HorizontalAlignment",
+"SortOrder": "SortOrder",
+"StartCorner": "StartCorner",
+"VerticalAlignment": "VerticalAlignment"
+},
+"types": {
+"CellPadding": "UDim2",
+"CellSize": "UDim2",
+"FillDirection": "EnumItem",
+"FillDirectionMaxCells": "number",
+"HorizontalAlignment": "EnumItem",
+"SortOrder": "EnumItem",
+"StartCorner": "EnumItem",
+"VerticalAlignment": "EnumItem"
+}
+},
+"UIListLayout": {
+"defaults": {
+"FillDirection": "Vertical",
+"HorizontalAlignment": "Left",
+"HorizontalFlex": "None",
+"ItemLineAlignment": "Automatic",
+"Padding": [
+0,
+0
+],
+"SortOrder": "Name",
+"VerticalAlignment": "Top",
+"VerticalFlex": "None",
+"Wraps": false
+},
+"enums": {
+"FillDirection": "FillDirection",
+"HorizontalAlignment": "HorizontalAlignment",
+"HorizontalFlex": "UIFlexAlignment",
+"ItemLineAlignment": "ItemLineAlignment",
+"SortOrder": "SortOrder",
+"VerticalAlignment": "VerticalAlignment",
+"VerticalFlex": "UIFlexAlignment"
+},
+"types": {
+"FillDirection": "EnumItem",
+"HorizontalAlignment": "EnumItem",
+"HorizontalFlex": "EnumItem",
+"ItemLineAlignment": "EnumItem",
+"Padding": "UDim",
+"SortOrder": "EnumItem",
+"VerticalAlignment": "EnumItem",
+"VerticalFlex": "EnumItem",
+"Wraps": "boolean"
+}
+},
+"UIPadding": {
+"defaults": {
+"PaddingBottom": [
+0,
+0
+],
+"PaddingLeft": [
+0,
+0
+],
+"PaddingRight": [
+0,
+0
+],
+"PaddingTop": [
+0,
+0
+]
+},
+"enums": [],
+"types": {
+"PaddingBottom": "UDim",
+"PaddingLeft": "UDim",
+"PaddingRight": "UDim",
+"PaddingTop": "UDim"
+}
+},
+"UIPageLayout": {
+"defaults": {
+"Animated": true,
+"Circular": false,
+"EasingDirection": "Out",
+"EasingStyle": "Back",
+"FillDirection": "Horizontal",
+"GamepadInputEnabled": true,
+"HorizontalAlignment": "Left",
+"Padding": [
+0,
+0
+],
+"ScrollWheelInputEnabled": true,
+"SortOrder": "Name",
+"TouchInputEnabled": true,
+"TweenTime": 1,
+"VerticalAlignment": "Top"
+},
+"enums": {
+"EasingDirection": "EasingDirection",
+"EasingStyle": "EasingStyle",
+"FillDirection": "FillDirection",
+"HorizontalAlignment": "HorizontalAlignment",
+"SortOrder": "SortOrder",
+"VerticalAlignment": "VerticalAlignment"
+},
+"types": {
+"Animated": "boolean",
+"Circular": "boolean",
+"EasingDirection": "EnumItem",
+"EasingStyle": "EnumItem",
+"FillDirection": "EnumItem",
+"GamepadInputEnabled": "boolean",
+"HorizontalAlignment": "EnumItem",
+"Padding": "UDim",
+"ScrollWheelInputEnabled": "boolean",
+"SortOrder": "EnumItem",
+"TouchInputEnabled": "boolean",
+"TweenTime": "number",
+"VerticalAlignment": "EnumItem"
+}
+},
+"UIScale": {
+"defaults": {
+"Scale": 1
+},
+"enums": [],
+"types": {
+"Scale": "number"
+}
+},
+"UIShadow": {
+"defaults": {
+"BlurRadius": [
+0,
+0
+],
+"Color": "#000000",
+"Enabled": true,
+"Inset": false,
+"Mode": "Shape",
+"Offset": [
+0,
+0,
+0,
+0
+],
+"ShowBehindParent": true,
+"Spread": [
+0,
+0,
+0,
+0
+],
+"Transparency": 0,
+"ZIndex": -1
+},
+"enums": {
+"Mode": "ApplyShadowMode"
+},
+"types": {
+"BlurRadius": "UDim",
+"Color": "Color3",
+"Enabled": "boolean",
+"Inset": "boolean",
+"Mode": "EnumItem",
+"Offset": "UDim2",
+"ShowBehindParent": "boolean",
+"Spread": "UDim2",
+"Transparency": "number",
+"ZIndex": "number"
+}
+},
+"UISizeConstraint": {
+"defaults": {
+"MaxSize": [
+1000000000,
+1000000000
+],
+"MinSize": [
+0,
+0
+]
+},
+"enums": [],
+"types": {
+"MaxSize": "Vector2",
+"MinSize": "Vector2"
+}
+},
+"UIStroke": {
+"defaults": {
+"ApplyStrokeMode": "Contextual",
+"BorderOffset": [
+0,
+0
+],
+"BorderStrokePosition": "Outer",
+"Color": "#000000",
+"Enabled": true,
+"LineJoinMode": "Round",
+"StrokeSizingMode": "FixedSize",
+"Thickness": 1,
+"Transparency": 0,
+"ZIndex": 1
+},
+"enums": {
+"ApplyStrokeMode": "ApplyStrokeMode",
+"BorderStrokePosition": "BorderStrokePosition",
+"LineJoinMode": "LineJoinMode",
+"StrokeSizingMode": "StrokeSizingMode"
+},
+"types": {
+"ApplyStrokeMode": "EnumItem",
+"BorderOffset": "UDim",
+"BorderStrokePosition": "EnumItem",
+"Color": "Color3",
+"Enabled": "boolean",
+"LineJoinMode": "EnumItem",
+"StrokeSizingMode": "EnumItem",
+"Thickness": "number",
+"Transparency": "number",
+"ZIndex": "number"
+}
+},
+"UITableLayout": {
+"defaults": {
+"FillDirection": "Vertical",
+"FillEmptySpaceColumns": false,
+"FillEmptySpaceRows": false,
+"HorizontalAlignment": "Left",
+"MajorAxis": "RowMajor",
+"Padding": [
+0,
+0,
+0,
+0
+],
+"SortOrder": "Name",
+"VerticalAlignment": "Top"
+},
+"enums": {
+"FillDirection": "FillDirection",
+"HorizontalAlignment": "HorizontalAlignment",
+"MajorAxis": "TableMajorAxis",
+"SortOrder": "SortOrder",
+"VerticalAlignment": "VerticalAlignment"
+},
+"types": {
+"FillDirection": "EnumItem",
+"FillEmptySpaceColumns": "boolean",
+"FillEmptySpaceRows": "boolean",
+"HorizontalAlignment": "EnumItem",
+"MajorAxis": "EnumItem",
+"Padding": "UDim2",
+"SortOrder": "EnumItem",
+"VerticalAlignment": "EnumItem"
+}
+},
+"UITextSizeConstraint": {
+"defaults": {
+"MaxTextSize": 100,
+"MinTextSize": 1
+},
+"enums": [],
+"types": {
+"MaxTextSize": "number",
+"MinTextSize": "number"
+}
+},
+"ViewportFrame": {
+"defaults": {
+"Active": false,
+"Ambient": "#c8c8c8",
+"AnchorPoint": [
+0,
+0
+],
+"AutomaticSize": "None",
+"BackgroundColor3": "#a3a2a5",
+"BackgroundTransparency": 0,
+"BorderColor3": "#1b2a35",
+"BorderMode": "Outline",
+"BorderSizePixel": 1,
+"ClipsDescendants": false,
+"Draggable": false,
+"ImageColor3": "#ffffff",
+"ImageTransparency": 0,
+"Interactable": true,
+"LayoutOrder": 0,
+"LightColor": "#8c8c8c",
+"Position": [
+0,
+0,
+0,
+0
+],
+"Rotation": 0,
+"Selectable": false,
+"SelectionBehaviorDown": "Escape",
+"SelectionBehaviorLeft": "Escape",
+"SelectionBehaviorRight": "Escape",
+"SelectionBehaviorUp": "Escape",
+"SelectionGroup": false,
+"SelectionOrder": 0,
+"Size": [
+0,
+0,
+0,
+0
+],
+"SizeConstraint": "RelativeXY",
+"Visible": true,
+"ZIndex": 1
+},
+"enums": {
+"AutomaticSize": "AutomaticSize",
+"BorderMode": "BorderMode",
+"SelectionBehaviorDown": "SelectionBehavior",
+"SelectionBehaviorLeft": "SelectionBehavior",
+"SelectionBehaviorRight": "SelectionBehavior",
+"SelectionBehaviorUp": "SelectionBehavior",
+"SizeConstraint": "SizeConstraint"
+},
+"types": {
+"Active": "boolean",
+"Ambient": "Color3",
+"AnchorPoint": "Vector2",
+"AutomaticSize": "EnumItem",
+"BackgroundColor3": "Color3",
+"BackgroundTransparency": "number",
+"BorderColor3": "Color3",
+"BorderMode": "EnumItem",
+"BorderSizePixel": "number",
+"ClipsDescendants": "boolean",
+"Draggable": "boolean",
+"ImageColor3": "Color3",
+"ImageTransparency": "number",
+"Interactable": "boolean",
+"LayoutOrder": "number",
+"LightColor": "Color3",
+"Position": "UDim2",
+"Rotation": "number",
+"Selectable": "boolean",
+"SelectionBehaviorDown": "EnumItem",
+"SelectionBehaviorLeft": "EnumItem",
+"SelectionBehaviorRight": "EnumItem",
+"SelectionBehaviorUp": "EnumItem",
+"SelectionGroup": "boolean",
+"SelectionOrder": "number",
+"Size": "UDim2",
+"SizeConstraint": "EnumItem",
+"Visible": "boolean",
+"ZIndex": "number"
+}
+}
+},
+"enums": {
+"ApplyShadowMode": [
+"Shape",
+"Text"
+],
+"ApplyStrokeMode": [
+"Contextual",
+"Border"
+],
+"AspectType": [
+"FitWithinMaxSize",
+"ScaleWithParentSize"
+],
+"AutomaticSize": [
+"None",
+"X",
+"Y",
+"XY"
+],
+"BorderMode": [
+"Outline",
+"Middle",
+"Inset"
+],
+"BorderStrokePosition": [
+"Outer",
+"Center",
+"Inner"
+],
+"ButtonStyle": [
+"Custom",
+"RobloxButtonDefault",
+"RobloxButton",
+"RobloxRoundButton",
+"RobloxRoundDefaultButton",
+"RobloxRoundDropdownButton"
+],
+"DominantAxis": [
+"Width",
+"Height"
+],
+"EasingDirection": [
+"In",
+"Out",
+"InOut"
+],
+"EasingStyle": [
+"Linear",
+"Sine",
+"Back",
+"Quad",
+"Quart",
+"Quint",
+"Bounce",
+"Elastic",
+"Exponential",
+"Circular",
+"Cubic",
+"Bezier",
+"Spring"
+],
+"ElasticBehavior": [
+"WhenScrollable",
+"Always",
+"Never"
+],
+"FillDirection": [
+"Horizontal",
+"Vertical"
+],
+"FrameStyle": [
+"Custom",
+"ChatBlue",
+"RobloxSquare",
+"RobloxRound",
+"ChatGreen",
+"ChatRed",
+"DropShadow"
+],
+"GradientTileMode": [
+"Clamp",
+"Repeat",
+"Mirror"
+],
+"GradientType": [
+"Linear",
+"Radial",
+"Conical",
+"Elliptical"
+],
+"HorizontalAlignment": [
+"Center",
+"Left",
+"Right"
+],
+"ItemLineAlignment": [
+"Automatic",
+"Start",
+"Center",
+"End",
+"Stretch"
+],
+"LineJoinMode": [
+"Round",
+"Bevel",
+"Miter"
+],
+"NormalId": [
+"Right",
+"Top",
+"Back",
+"Left",
+"Bottom",
+"Front"
+],
+"ResamplerMode": [
+"Default",
+"Pixelated"
+],
+"SafeAreaCompatibility": [
+"None",
+"FullscreenExtension"
+],
+"ScaleType": [
+"Stretch",
+"Slice",
+"Tile",
+"Fit",
+"Crop"
+],
+"ScreenInsets": [
+"None",
+"DeviceSafeInsets",
+"CoreUISafeInsets",
+"TopbarSafeInsets"
+],
+"ScrollBarInset": [
+"None",
+"ScrollBar",
+"Always"
+],
+"ScrollingDirection": [
+"X",
+"Y",
+"XY"
+],
+"SelectionBehavior": [
+"Escape",
+"Stop"
+],
+"SizeConstraint": [
+"RelativeXY",
+"RelativeXX",
+"RelativeYY"
+],
+"SortOrder": [
+"Name",
+"Custom",
+"LayoutOrder"
+],
+"StartCorner": [
+"TopLeft",
+"TopRight",
+"BottomLeft",
+"BottomRight"
+],
+"StrokeSizingMode": [
+"FixedSize",
+"ScaledSize"
+],
+"SurfaceGuiSizingMode": [
+"FixedSize",
+"PixelsPerStud"
+],
+"TableMajorAxis": [
+"RowMajor",
+"ColumnMajor"
+],
+"TextDirection": [
+"Auto",
+"LeftToRight",
+"RightToLeft"
+],
+"TextTruncate": [
+"None",
+"AtEnd",
+"SplitWord"
+],
+"TextXAlignment": [
+"Left",
+"Right",
+"Center"
+],
+"TextYAlignment": [
+"Top",
+"Center",
+"Bottom"
+],
+"UIDragDetectorBoundingBehavior": [
+"Automatic",
+"EntireObject",
+"HitPoint"
+],
+"UIDragDetectorDragRelativity": [
+"Absolute",
+"Relative"
+],
+"UIDragDetectorDragSpace": [
+"Parent",
+"LayerCollector",
+"Reference"
+],
+"UIDragDetectorDragStyle": [
+"TranslatePlane",
+"TranslateLine",
+"Rotate",
+"Scriptable"
+],
+"UIDragDetectorResponseStyle": [
+"Offset",
+"Scale",
+"CustomOffset",
+"CustomScale"
+],
+"UIDragSpeedAxisMapping": [
+"XY",
+"XX",
+"YY"
+],
+"UIFlexAlignment": [
+"None",
+"Fill",
+"SpaceAround",
+"SpaceBetween",
+"SpaceEvenly"
+],
+"UIFlexMode": [
+"None",
+"Grow",
+"Shrink",
+"Fill",
+"Custom"
+],
+"VerticalAlignment": [
+"Center",
+"Top",
+"Bottom"
+],
+"VerticalScrollBarPosition": [
+"Right",
+"Left"
+],
+"ZIndexBehavior": [
+"Global",
+"Sibling"
+]
+}
+}

@@ -1,0 +1,12 @@
+{
+  "about": "White outlined text.",
+  "options": {"text": [".Text"], "size": [".TextSize"], "color": [".TextColor3"], "align": [".TextXAlignment"]},
+  "node": {
+    "class": "TextLabel",
+    "name": "Label",
+    "props": {"BackgroundTransparency": 1, "FontFace": "Montserrat ExtraBold", "TextColor3": "#ffffff", "TextSize": 24, "Text": "Text", "Size": [0, 240, 0, 34], "TextXAlignment": "Left"},
+    "children": [
+      {"class": "UIStroke", "name": "UIStroke", "props": {"StrokeSizingMode": "ScaledSize", "Thickness": 0.115}}
+    ]
+  }
+}

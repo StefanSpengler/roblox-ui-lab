@@ -1,0 +1,30 @@
+{
+  "about": "A list row: icon and name on the left, whatever you add lines up on the right.",
+  "inside": "Right",
+  "options": {"text": ["Title.Text"], "icon": ["Icon.Image"]},
+  "node": {
+    "class": "Frame",
+    "name": "Row",
+    "props": {"BackgroundColor3": "#222840", "BorderSizePixel": 0, "Size": [1, 0, 0, 72]},
+    "children": [
+      {"class": "UICorner", "name": "UICorner", "props": {"CornerRadius": [0, 8]}},
+      {"class": "ImageLabel", "name": "Icon", "props": {"AnchorPoint": [0, 0.5], "BackgroundTransparency": 1, "Position": [0, 12, 0.5, 0], "Size": [0, 52, 0, 52], "ScaleType": "Fit"}},
+      {
+        "class": "TextLabel",
+        "name": "Title",
+        "props": {"BackgroundTransparency": 1, "FontFace": "Montserrat ExtraBold", "TextColor3": "#ffffff", "TextSize": 24, "Text": "Row", "Position": [0, 78, 0, 0], "Size": [0.5, -78, 1, 0], "TextXAlignment": "Left"},
+        "children": [
+          {"class": "UIStroke", "name": "UIStroke", "props": {"StrokeSizingMode": "ScaledSize", "Thickness": 0.115}}
+        ]
+      },
+      {
+        "class": "Frame",
+        "name": "Right",
+        "props": {"AnchorPoint": [1, 0.5], "BackgroundTransparency": 1, "Position": [1, -10, 0.5, 0], "Size": [0.5, 0, 0, 52]},
+        "children": [
+          {"class": "UIListLayout", "name": "UIListLayout", "props": {"FillDirection": "Horizontal", "HorizontalAlignment": "Right", "VerticalAlignment": "Center", "Padding": [0, 12], "SortOrder": "LayoutOrder"}}
+        ]
+      }
+    ]
+  }
+}

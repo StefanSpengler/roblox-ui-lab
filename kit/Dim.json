@@ -1,0 +1,5 @@
+{
+  "about": "Darkens the game behind a window. A Frame that takes clicks, never a button.",
+  "options": {},
+  "node": {"class": "Frame", "name": "Dim", "props": {"Active": true, "BackgroundColor3": "#000000", "BackgroundTransparency": 0.45, "BorderSizePixel": 0, "Position": [0, -200, 0, -200], "Size": [1, 400, 1, 400]}}
+}

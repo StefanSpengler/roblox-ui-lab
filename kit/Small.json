@@ -1,0 +1,10 @@
+{
+  "about": "Plain small grey-blue text for a dark body.",
+  "options": {"text": [".Text"], "size": [".TextSize"], "color": [".TextColor3"], "align": [".TextXAlignment"]},
+  "node": {
+    "class": "TextLabel",
+    "name": "Small",
+    "props": {"BackgroundTransparency": 1, "FontFace": "Montserrat Bold", "TextColor3": "#a9b3d6", "TextSize": 18, "Text": "Text", "Size": [0, 240, 0, 26], "TextXAlignment": "Left"},
+    "children": []
+  }
+}

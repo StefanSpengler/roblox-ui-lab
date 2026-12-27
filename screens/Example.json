@@ -1,0 +1,55 @@
+{
+  "name": "Example",
+  "fit": {"piece": "Window", "design": [1000, 676], "margin": 12, "top": 48, "max": 1.1},
+  "root": {
+    "class": "ScreenGui",
+    "name": "Example",
+    "props": {"ZIndexBehavior": "Sibling", "ResetOnSpawn": false, "ScreenInsets": "DeviceSafeInsets"},
+    "children": [
+      {"use": "Dim"},
+      {
+        "use": "Window",
+        "title": "New window",
+        "icon": "art/icons/star.png",
+        "children": [
+          {"class": "UIListLayout", "name": "UIListLayout", "props": {"Padding": [0, 12], "SortOrder": "LayoutOrder"}},
+          {
+            "use": "Row",
+            "name": "Money",
+            "text": "Money",
+            "icon": "art/icons/coin.png",
+            "props": {"LayoutOrder": 1},
+            "children": [
+              {"use": "Well", "hint": "1M", "props": {"Size": [0, 120, 0, 52], "LayoutOrder": 1}},
+              {"use": "Button", "text": "Give", "props": {"LayoutOrder": 2}}
+            ]
+          },
+          {
+            "use": "Row",
+            "name": "Spins",
+            "text": "Wheel spins",
+            "icon": "art/icons/bolt.png",
+            "props": {"LayoutOrder": 2},
+            "children": [
+              {"use": "Button", "text": "Test", "color": "blue"},
+              {"use": "Button", "text": "Clear", "color": "red"}
+            ]
+          },
+          {
+            "class": "Frame",
+            "name": "Tiles",
+            "props": {"BackgroundTransparency": 1, "LayoutOrder": 3, "Size": [1, 0, 0, 160]},
+            "children": [
+              {"class": "UIListLayout", "name": "UIListLayout", "props": {"FillDirection": "Horizontal", "Padding": [0, 12], "SortOrder": "LayoutOrder"}},
+              {"use": "Tile", "text": "Pets", "color": "blue", "icon": "art/icons/star.png"},
+              {"use": "Tile", "text": "Events", "color": "purple", "icon": "art/icons/heart.png"},
+              {"use": "Tile", "text": "Boosts", "color": "gold", "icon": "art/icons/bolt.png"},
+              {"use": "Tile", "text": "Luck", "color": "lime", "icon": "art/icons/coin.png"}
+            ]
+          }
+        ],
+        "props": {"Position": [0.5, 0, 0.5, 18]}
+      }
+    ]
+  }
+}

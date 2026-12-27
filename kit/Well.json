@@ -1,0 +1,14 @@
+{
+  "about": "Dark box to type in.",
+  "options": {"hint": [".PlaceholderText"], "text": [".Text"]},
+  "node": {
+    "children": [
+      {"class": "UICorner", "name": "UICorner", "props": {"CornerRadius": [0, 8]}},
+      {"class": "UIStroke", "name": "UIStroke", "props": {"Thickness": 3, "ApplyStrokeMode": "Border"}},
+      {"class": "UIPadding", "name": "UIPadding", "props": {"PaddingLeft": [0, 14], "PaddingRight": [0, 14]}}
+    ],
+    "class": "TextBox",
+    "name": "Well",
+    "props": {"FontFace": "Montserrat Bold", "TextColor3": "#ffffff", "Text": "", "ClearTextOnFocus": false, "TextXAlignment": "Left", "ClipsDescendants": true, "TextSize": 22, "PlaceholderColor3": "#8f9ac1", "Size": [0, 300, 0, 52], "PlaceholderText": "Type here", "BorderSizePixel": 0, "BackgroundColor3": "#090c16"}
+  }
+}

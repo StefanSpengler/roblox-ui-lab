@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UI lab</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/editor.css">
+</head>
+<body>
+<header id="bar">
+  <label class="pick">Screen <select id="screen"></select></label>
+  <span id="variants" class="seg" role="group" aria-label="Variants"></span>
+  <button id="addVariant" title="Copy this design into a new variant to try something else">New variant</button>
+  <span class="gap"></span>
+  <span id="devices" class="seg" role="group" aria-label="Device"></span>
+  <label class="pick" id="stateBox">State <select id="state"></select></label>
+  <span class="seg" role="group" aria-label="Mode"><button id="modeEdit" aria-pressed="true" title="Click to select, drag to move">Edit</button><button id="modeTry" aria-pressed="false" title="Click its buttons and scroll its lists, like in the game">Try</button></span>
+  <span class="gap"></span>
+  <button id="undo" class="icon"></button><button id="redo" class="icon"></button>
+  <span class="seg" role="group" aria-label="Zoom"><button id="zoomOut" class="icon"></button><button id="zoomFit" title="Fit the screen in the window (0)">Fit</button><button id="zoomIn" class="icon"></button></span>
+  <button id="side" aria-pressed="false" title="Every variant and the saved version next to each other">Side by side</button>
+  <button id="checkNow" title="Look for cut text, overlaps, small buttons and faint text">Check</button>
+  <button id="save" class="main" title="Ctrl+S">Save</button>
+</header>
+<div id="notice" role="status" hidden></div>
+<main>
+  <aside id="left">
+    <div class="tabs" role="tablist"><button id="tabLayers" role="tab" aria-selected="true">Layers</button><button id="tabPieces" role="tab" aria-selected="false">Add a piece</button></div>
+    <input id="find" type="search" placeholder="Find a layer" aria-label="Find a layer">
+    <div id="tree" role="tree" aria-label="Layers"></div>
+    <div id="pieces" hidden></div>
+  </aside>
+  <section id="stage" tabindex="0" aria-label="Design"><div id="boards"></div></section>
+  <aside id="right" aria-label="Selected piece"></aside>
+</main>
+<section id="faults" hidden aria-label="Faults"></section>
+<dialog id="art"><form method="dialog"><h2>Choose a picture</h2><input type="search" id="artFind" placeholder="Search the art folder" aria-label="Search the art folder"><button value="close">Close</button></form><div id="artGrid"></div></dialog>
+<script src="/engine.js"></script><script src="/check.js"></script><script src="/editor.js"></script>
+</body>
+</html>

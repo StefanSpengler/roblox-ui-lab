@@ -1,0 +1,32 @@
+{
+  "about": "Big coloured tile: icon over a label.",
+  "options": {"text": ["Face.Text"], "icon": ["Icon.Image"], "color": {"sky": {"UIGradient.Color": [[0, "#29d9ff"], [1, "#0e6fd8"]]}, "gold": {"UIGradient.Color": [[0, "#ffe83a"], [1, "#ffab12"]]}, "blue": {"UIGradient.Color": [[0, "#37c9ff"], [1, "#1b63e6"]]}, "purple": {"UIGradient.Color": [[0, "#d45bff"], [1, "#8f12e0"]]}, "red": {"UIGradient.Color": [[0, "#ff5a6e"], [1, "#d3122c"]]}, "teal": {"UIGradient.Color": [[0, "#46f0d0"], [1, "#0c9c9c"]]}, "lime": {"UIGradient.Color": [[0, "#c9f52c"], [1, "#3dbb0e"]]}}},
+  "node": {
+    "name": "Tile",
+    "class": "TextButton",
+    "children": [
+      {"class": "UICorner", "name": "UICorner", "props": {"CornerRadius": [0, 9]}},
+      {"class": "UIStroke", "name": "UIStroke", "props": {"Thickness": 3, "ApplyStrokeMode": "Border"}},
+      {"class": "ImageLabel", "name": "Icon", "props": {"AnchorPoint": [0.5, 0], "Image": "art/icons/star.png", "BackgroundTransparency": 1, "Position": [0.5, 0, 0, 8], "ScaleType": "Fit", "Size": [1, -16, 1, -60]}},
+      {
+        "children": [
+          {"class": "UIStroke", "name": "UIStroke", "props": {"StrokeSizingMode": "ScaledSize", "Thickness": 0.115}}
+        ],
+        "class": "TextLabel",
+        "name": "Face",
+        "props": {"FontFace": "Montserrat ExtraBold", "BackgroundTransparency": 1, "Position": [0, 4, 1, -36], "TextColor3": "#ffffff", "Text": "Players", "TextSize": 27, "Size": [1, -8, 0, 30]}
+      },
+      {"class": "UIGradient", "name": "UIGradient", "props": {"Rotation": 90, "Color": [[0, "#29d9ff"], [1, "#0e6fd8"]]}},
+      {
+        "children": [
+          {"class": "UICorner", "name": "UICorner", "props": {"CornerRadius": [0, 7]}},
+          {"class": "UIStroke", "name": "UIStroke", "props": {"Thickness": 2, "Transparency": 0.65, "ApplyStrokeMode": "Border", "Color": "#ffffff"}}
+        ],
+        "class": "Frame",
+        "name": "Shine",
+        "props": {"BorderSizePixel": 0, "Position": [0, 3, 0, 3], "BackgroundTransparency": 1, "Size": [1, -6, 1, -6]}
+      }
+    ],
+    "props": {"BackgroundColor3": "#ffffff", "Size": [0, 221, 0, 160], "AnchorPoint": [0.5, 0.5], "Text": "", "BorderSizePixel": 0, "AutoButtonColor": false}
+  }
+}

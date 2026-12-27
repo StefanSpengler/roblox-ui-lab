@@ -1,0 +1,30 @@
+<!DOCTYPE html><meta charset="utf-8"><title>UI lab</title><script src="/engine.js"></script><script src="/check.js"></script>
+<script>
+const L = window.UILab;
+let back = {};
+async function backdrop(kind) {
+  if (!kind || kind === "none" || kind[0] === "#") return null;
+  if (!back[kind]) back[kind] = await createImageBitmap(await (await fetch("/backdrop?kind=" + kind)).blob());
+  return back[kind];
+}
+function underlay(c, w, h, kind, pic) {
+  if (kind && kind[0] === "#") { c.fillStyle = kind; c.fillRect(0, 0, w, h); }
+  if (pic) { const k = Math.max(w / pic.width, h / pic.height); c.imageSmoothingQuality = "high"; c.drawImage(pic, (w - pic.width * k) / 2, (h - pic.height * k) / 2, pic.width * k, pic.height * k); }
+}
+// job: {doc, device, state, bg, scale, crop, check, numbers, picture}
+async function run(job) {
+  const lost = await L.load(job.doc), top = L.layout(job.doc, job.device, job.state, job.scrolls), out = { lost };
+  const k = job.scale || 1, { w, h } = job.device;
+  const c = L.canvas(w * k, h * k), x = c.getContext("2d");
+  if (job.picture !== false || job.check) { underlay(x, c.width, c.height, job.bg, await backdrop(job.bg)); x.setTransform(k, 0, 0, k, 0, 0); L.draw(x, top, { hints: job.hints }); }
+  if (job.picture !== false) {
+    let o = c;
+    if (job.crop) { const [a, b, u, v] = job.crop; o = L.canvas(u * k, v * k); o.getContext("2d").drawImage(c, -a * k, -b * k); }
+    out.png = o.toDataURL("image/png").split(",")[1];
+  }
+  if (job.numbers) out.numbers = L.numbers(top);
+  if (job.check) out.faults = check(job.doc, top, job.device, job.rules, async () => { }, { under: (c2, W, H) => underlay(c2, W, H, job.bg, back[job.bg]) });
+  return out;
+}
+window.ready = true;
+</script>
